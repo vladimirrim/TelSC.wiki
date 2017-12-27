@@ -3,6 +3,15 @@
 ## Описание
 Данное приложение создаёт стикеры telegram, редактируя фотографии пользователя.
 
+## Ссылки
+>[Презентация проекта](https://docs.google.com/presentation/d/1jPl_XiZ8vIPeRy7_Onp2qbpaCq_j7gEMZtAPa1YjvTI/edit?usp=sharing)
+
+>[Видео, пример использования №1](https://drive.google.com/file/d/1Ejy_9vK-YiXdK4ZIdfvxt5gpCtZVcR2n/view)
+
+>[Видео, пример использования №2](https://drive.google.com/file/d/1JBzZYyAFJ9kdAoRy5CM9tVACIz2g7GYx/view)
+
+>[APK файл](https://www.dropbox.com/s/5x6rpzxor4pa1hn/app-debug.apk?dl=0)
+
 ## Запланированные возможности
 > Рисование линий
 
